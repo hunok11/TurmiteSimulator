@@ -1,0 +1,23 @@
+{
+  "-1_0": {
+    "oldColor": -1,
+    "currentState": 0,
+    "newColor": -65536,
+    "turn": "RIGHT",
+    "nextState": 0
+  },
+  "-65536_0": {
+    "oldColor": -65536,
+    "currentState": 0,
+    "newColor": -16776961,
+    "turn": "LEFT",
+    "nextState": 0
+  },
+  "-16776961_0": {
+    "oldColor": -16776961,
+    "currentState": 0,
+    "newColor": -1,
+    "turn": "LEFT",
+    "nextState": 0
+  }
+}
